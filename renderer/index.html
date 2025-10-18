@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Lector PDF DIANASIS</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="container">
+    <div id="sidebar">
+      <button id="btnAddPdf">Agregar PDF</button>
+      <ul id="pdfList"></ul>
+    </div>
+    <div id="viewer">
+      <iframe id="pdfViewer" width="100%" height="100%"></iframe>
+    </div>
+  </div>
+  <!-- Modal de configuración MySQL -->
+  <div id="mysqlConfigModal" style="display:none;position:fixed;top:0;left:0;width:100vw;height:100vh;background:rgba(0,0,0,0.4);z-index:1000;align-items:center;justify-content:center;">
+    <div style="background:#fff;padding:24px;border-radius:8px;min-width:320px;max-width:90vw;box-shadow:0 2px 16px #0002;">
+      <h2>Configurar MySQL</h2>
+      <form id="mysqlConfigForm">
+        <label>Host:<br><input type="text" id="mysqlHost" required></label><br>
+        <label>Usuario:<br><input type="text" id="mysqlUser" required></label><br>
+        <label>Contraseña:<br><input type="password" id="mysqlPassword"></label><br>
+        <label>Base de datos:<br><input type="text" id="mysqlDatabase" required></label><br>
+        <button type="submit">Guardar</button>
+        <button type="button" id="mysqlConfigCancel">Cancelar</button>
+      </form>
+      <div id="mysqlConfigMsg" style="color:green;margin-top:8px;"></div>
+    </div>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,26 @@
+# Node.js
+node_modules/
+package-lock.json
+
+# Electron-builder
+/dist/
+/build/
+*.log
+
+# VSCode
+.vscode/
+
+# Caché de electron-builder
+C:/Users/Usuario/AppData/Local/electron-builder/Cache/
+
+# Archivos temporales
+*.tmp
+*.temp
+
+# Configuración local
+mysql_config.txt
+
+# Otros
+.DS_Store
+Thumbs.db
+.env
